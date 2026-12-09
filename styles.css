@@ -957,48 +957,61 @@ section[id],
   border-radius: var(--radius-pill);
 }
 
-.precision-visual {
-  width: 100%;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-.precision-svg {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.precision-scope-grid {
+.scope-cards-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 8px;
+  gap: 12px;
 }
 
-.scope-pill {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+.scope-card {
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
-  padding: 10px 12px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform var(--transition), border-color var(--transition), background-color var(--transition);
 }
 
-.scope-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--coral);
-  box-shadow: 0 0 0 3px rgba(230, 86, 68, 0.25);
-  flex-shrink: 0;
+.scope-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(230, 86, 68, 0.55);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.scope-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: rgba(230, 86, 68, 0.2);
+  border: 1px solid rgba(230, 86, 68, 0.42);
+  color: #FFB4AA;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scope-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.scope-card h3 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.35;
+}
+
+.scope-card p {
+  font-size: 0.84rem;
+  color: rgba(244, 246, 255, 0.78);
+  line-height: 1.6;
 }
 
 @media (min-width: 560px) {
-  .precision-scope-grid {
+  .scope-cards-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
