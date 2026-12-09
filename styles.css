@@ -134,6 +134,11 @@ ol {
   padding-block: 60px;
 }
 
+section[id],
+#booking-form {
+  scroll-margin-top: 86px;
+}
+
 .section-alt {
   background-color: var(--slate-bg);
 }
@@ -1267,7 +1272,7 @@ ol {
   margin-top: 2px;
 }
 
-.factor-item h4 {
+.factor-item h3 {
   font-size: 0.98rem;
   font-weight: 800;
   color: var(--navy);
@@ -1287,7 +1292,7 @@ ol {
   padding: 18px 20px;
 }
 
-.prep-box h4 {
+.prep-box h3 {
   color: #FFB4AA;
   font-size: 0.96rem;
   font-weight: 800;
@@ -1520,7 +1525,7 @@ ol {
 }
 
 .faq-item.is-open .faq-answer {
-  max-height: 360px;
+  max-height: 520px;
 }
 
 .faq-answer p {
@@ -1639,7 +1644,7 @@ ol {
   max-width: 420px;
 }
 
-.site-footer h4 {
+.site-footer h3 {
   color: var(--white);
   font-size: 1.02rem;
   font-weight: 800;

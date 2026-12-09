@@ -18,9 +18,9 @@
 
   function normalizeSaudiPhone(raw) {
     var cleaned = toEnglishDigits(raw).replace(/[\s\-()+]/g, '');
-    if (cleaned.startsWith('00966')) cleaned = '0' + cleaned.slice(5);
-    else if (cleaned.startsWith('966')) cleaned = '0' + cleaned.slice(3);
-    else if (cleaned.length === 9 && cleaned.startsWith('5')) cleaned = '0' + cleaned;
+    if (cleaned.startsWith('00966')) cleaned = cleaned.slice(5);
+    else if (cleaned.startsWith('966')) cleaned = cleaned.slice(3);
+    if (cleaned.length === 9 && cleaned.startsWith('5')) cleaned = '0' + cleaned;
     return cleaned;
   }
 
